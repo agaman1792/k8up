@@ -83,7 +83,7 @@ type Configuration struct {
 	PruneKeepWeekly  int
 	PruneKeepMonthly int
 	PruneKeepYearly  int
-	PruneKeepTags    bool
+	PruneKeepTags    []string
 
 	PruneKeepWithin        string
 	PruneKeepWithinHourly  string
